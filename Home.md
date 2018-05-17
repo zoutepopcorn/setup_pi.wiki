@@ -34,6 +34,11 @@ als je geen desktop omgeving wil -> RASPBIAN STRETCH LITE
 ## open de terminal
 ![](https://barnabypaulkent.files.wordpress.com/2012/12/pi-cars-highlight-browser-on-raspberry-pi.png?w=400)
 
+## ssh
+```
+ssh pi@raspberrypi
+pass => raspberry
+```
 
 ## typ
 ``` 
